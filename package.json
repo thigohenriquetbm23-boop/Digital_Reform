@@ -1,0 +1,17 @@
+{
+  "name": "Digital Reform",
+  "version": "1.0.0",
+  "description": "Gerador de tutoriais visuais de manutenção doméstica com Gemini",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "multer": "^2.2.0"
+  }
+}
