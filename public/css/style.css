@@ -1177,3 +1177,80 @@ footer{
         margin:0 auto;
     }
 }
+
+/* =========================
+   PÁGINA SOBRE
+========================= */
+
+.sobre-topo{
+    padding:150px 8% 80px;
+    text-align:center;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(37,99,235,.35), transparent 45%),
+        linear-gradient(135deg, var(--navy), var(--navy-2));
+}
+
+.sobre-topo h1{
+    color:white;
+    font-size:2.8rem;
+    margin-bottom:14px;
+}
+
+.sobre-topo p{
+    color:#cbd5e1;
+    font-size:1.1rem;
+    max-width:620px;
+    margin:0 auto;
+    line-height:1.7;
+}
+
+.integrantes{
+    background:#f8fafc;
+}
+
+.integrantes-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    max-width:800px;
+    margin:auto;
+}
+
+.integrante{
+    background:white;
+    padding:40px 30px;
+    border-radius:var(--raio);
+    text-align:center;
+    box-shadow:var(--sombra);
+    transition:.4s;
+}
+
+.integrante:hover{
+    transform:translateY(-10px);
+}
+
+.integrante-foto{
+    width:110px;
+    height:110px;
+    border-radius:50%;
+    margin:0 auto 22px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(135deg, var(--azul), var(--azul-claro));
+    color:white;
+    font-size:3.2rem;
+    font-weight:800;
+    border:4px solid #dbeafe;
+}
+
+.integrante h3{
+    font-size:1.2rem;
+    color:#111827;
+    margin-bottom:8px;
+}
+
+.integrante span{
+    color:var(--texto-suave);
+    font-size:.95rem;
+}
